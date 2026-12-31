@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400">
+  <defs>
+    <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.7"/>
+    </filter>
+    <pattern id="hb" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-41)"><line x1="0" y1="0" x2="0" y2="7" stroke="#a9c7e8" stroke-width="2.2"/></pattern>
+    <pattern id="hg" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-41)"><line x1="0" y1="0" x2="0" y2="7" stroke="#b7dcc0" stroke-width="2.2"/></pattern>
+    <pattern id="hy" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-41)"><line x1="0" y1="0" x2="0" y2="7" stroke="#f0dba0" stroke-width="2.2"/></pattern>
+    <pattern id="hp" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-41)"><line x1="0" y1="0" x2="0" y2="7" stroke="#e8bfd0" stroke-width="2.2"/></pattern>
+  </defs>
+  <rect width="880" height="400" fill="#ffffff"/>
+  <g filter="url(#rough)" fill="none" stroke="#1a1a1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="50" y="48" width="210" height="58" rx="8" fill="url(#hb)"/>
+    <rect x="50" y="128" width="210" height="58" rx="8" fill="url(#hg)"/>
+    <rect x="50" y="208" width="210" height="58" rx="8" fill="url(#hy)"/>
+    <rect x="50" y="288" width="210" height="58" rx="8" fill="url(#hp)"/>
+    <path d="M268 78 C340 82 370 150 432 178"/>
+    <path d="M268 158 C330 160 380 178 432 190"/>
+    <path d="M268 238 C330 236 380 216 432 204"/>
+    <path d="M268 318 C340 314 370 244 432 216"/>
+    <path d="M420 186 L436 197 L420 210"/>
+    <!-- 제품 화면 -->
+    <rect x="560" y="60" width="250" height="280" rx="14"/>
+    <line x1="560" y1="104" x2="810" y2="104"/>
+    <rect x="584" y="128" width="202" height="34" rx="6"/>
+    <rect x="584" y="178" width="202" height="34" rx="6"/>
+    <rect x="584" y="236" width="96" height="40" rx="20" fill="url(#hb)"/>
+    <rect x="690" y="236" width="96" height="40" rx="20"/>
+    <line x1="584" y1="300" x2="740" y2="300"/>
+    <line x1="584" y1="316" x2="690" y2="316"/>
+    <circle cx="582" cy="82" r="6"/><circle cx="602" cy="82" r="6"/>
+    <path d="M448 197 L548 197"/>
+    <path d="M536 187 L550 197 L536 208"/>
+  </g>
+  <g font-family="'Nanum Pen Script', cursive" fill="#1a1a1a" text-anchor="middle">
+    <text x="155" y="86" font-size="30">플랫폼 가이드라인</text>
+    <text x="155" y="166" font-size="30">정부 디자인 시스템</text>
+    <text x="155" y="246" font-size="30">기업 디자인 시스템</text>
+    <text x="155" y="326" font-size="30">오픈소스 컴포넌트</text>
+    <text x="498" y="180" font-size="26">골라 쓰기</text>
+    <text x="700" y="90" font-size="28">스타트업 제품</text>
+  </g>
+</svg>
