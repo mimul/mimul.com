@@ -97,5 +97,14 @@
     ],
     "date": "2019-10-21T21:01:43Z",
     "type": "youtube"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLSE8ODhjZXjYMAgsGH-GtY5rJYZ6zjsd5",
+    "title": "CMU Intro to Database Systems",
+    "tags": [
+      "database"
+    ],
+    "date": "2026-04-27T22:21:50Z",
+    "type": "youtube"
   }
 ]
